@@ -1,0 +1,21 @@
+{
+  "paginationInfo": {"pageIndex": 1, "pageSize": 50, "totalPages": 3, "totalRecords": 120},
+  "results": [
+    {
+      "id": 880975,
+      "publishDate": "2026-12-15T00:00:00Z",
+      "companyName": "Banco de Costa Rica",
+      "title": "Técnico de soporte técnico",
+      "city": "San José",
+      "jobOfferUrl": "/cr/ofertas-trabajo/tecnico-de-soporte/880975"
+    },
+    {
+      "id": 880976,
+      "publishDate": "2026-12-14T00:00:00Z",
+      "companyName": "Acme S.A.",
+      "title": "Soporte de redes",
+      "city": {"name": "Heredia"},
+      "jobOfferUrl": "https://www.elempleo.com/cr/ofertas-trabajo/soporte-de-redes/880976"
+    }
+  ]
+}

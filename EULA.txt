@@ -1,0 +1,67 @@
+CONTRATO DE LICENCIA DE USUARIO FINAL (EULA)
+Buscador de Puestos
+
+Copyright (c) 2026 Emmanuel Pérez Mora. Todos los derechos reservados.
+Versión del contrato: 1.0 (2026-12-16).
+
+ACEPTACIÓN
+Al instalar, ejecutar o conservar una copia de este software usted acepta este
+contrato. Si no lo acepta, no use el software y elimine todas sus copias.
+
+1. TITULARIDAD
+El software, su código fuente, documentación, diseño, nombre y logotipo son
+propiedad de Emmanuel Pérez Mora (el "titular"). Este contrato no transfiere
+ningún derecho de propiedad intelectual salvo los expresamente concedidos.
+
+2. LICENCIA DE USO
+Se concede una licencia personal, limitada, no exclusiva, no transferible y
+revocable para instalar y usar el software en equipos del licenciatario, con
+fines personales o internos. Se permite una copia de respaldo por equipo.
+
+3. RESTRICCIONES
+Salvo autorización escrita del titular, no se permite:
+a) copiar, redistribuir, publicar o poner el software a disposición de terceros;
+b) modificarlo, traducirlo, descompilarlo o realizar ingeniería inversa, salvo
+   en la medida en que la ley aplicable lo permita;
+c) sublicenciarlo, alquilarlo, venderlo o explotarlo comercialmente;
+d) crear obras derivadas o incorporarlo a otro producto;
+e) eliminar o alterar los avisos de copyright o de licencia.
+
+4. COMPONENTES DE TERCEROS
+El software incluye o se empaqueta con bibliotecas de terceros bajo sus propias
+licencias, detalladas en THIRD_PARTY_NOTICES.txt. Para esos componentes
+prevalecen sus licencias sobre este contrato.
+
+5. DATOS DEL USUARIO
+El software se ejecuta localmente y no envía datos a servicios del titular.
+Las ofertas, el perfil y los archivos generados pertenecen al licenciatario,
+que es responsable de su respaldo.
+
+6. ACTUALIZACIONES
+Las actualizaciones se rigen por este mismo contrato salvo que acompañen una
+licencia distinta. El titular no está obligado a mantenerlas ni a prestarlas.
+
+7. SIN GARANTÍA
+El software se entrega "tal cual" y "según disponibilidad", sin garantías
+expresas ni implícitas, incluidas las de comerciabilidad, idoneidad para un fin
+concreto, ausencia de errores o de infracción. El uso corre por cuenta del
+licenciatario.
+
+8. LIMITACIÓN DE RESPONSABILIDAD
+En la máxima medida permitida por la ley, el titular no responde por daños
+indirectos, incidentales, especiales o consecuentes, ni por pérdida de datos,
+lucro cesante o interrupción del servicio. La responsabilidad total no excederá
+el importe pagado por el software.
+
+9. TERMINACIÓN
+La licencia termina automáticamente si se incumple este contrato. Al terminar
+deben eliminarse todas las copias del software.
+
+10. LEGISLACIÓN APLICABLE
+Se rige por las leyes de Costa Rica, con sus tribunales como jurisdicción.
+Para usuarios fuera de Costa Rica se respetarán las normas obligatorias de
+protección al consumidor de su lugar de residencia.
+
+11. CONTACTO
+Emmanuel Pérez Mora
+128647995+MREmmanuel09@users.noreply.github.com
